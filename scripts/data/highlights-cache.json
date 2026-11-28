@@ -3559,5 +3559,58 @@
     },
     "attempts": 5,
     "lastCheckedDate": "2026-11-26"
+  },
+  "560658": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "WDag0_1t1Q55LBkKjgW0NayptD4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "7apAiRSv8bw"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-28T01:43:51Z",
+        "channelId": "UCU2PacFf99vhb3hNiYDmxww",
+        "title": "Nottingham Forest 3-2 Chelsea | HIGHLIGHTS | Premier League 2026/27",
+        "description": "PL Matchday 12 - Highlights of Chelsea's 3-2 Premier League defeat against Nottingham Forest at the City Ground... Subscribe to ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/7apAiRSv8bw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/7apAiRSv8bw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/7apAiRSv8bw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/7apAiRSv8bw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/7apAiRSv8bw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/7apAiRSv8bw/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Chelsea Football Club",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-28T01:43:51Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-11-28"
   }
 }
