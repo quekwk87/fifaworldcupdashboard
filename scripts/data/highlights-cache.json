@@ -3666,6 +3666,59 @@
     "attempts": 1,
     "lastCheckedDate": "2026-11-29"
   },
+  "560654": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "DxODajJNRxgPJPIEpujJQn6HCWk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "XDmHFmGl5zI"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-29T22:00:06Z",
+        "channelId": "UCpryVRk_VDudG8SHXgWcG0w",
+        "title": "HAVERTZ &amp; TIMBER SCORE IN ENTERTAINING DRAW | HIGHLIGHTS | Arsenal vs Manchester City (2-2) | PL",
+        "description": "Kai Havertz and Jurrien Timber both grabbed equalisers which saw us take a share of the spoils at Emirates Stadium following an ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/XDmHFmGl5zI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/XDmHFmGl5zI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/XDmHFmGl5zI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/XDmHFmGl5zI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/XDmHFmGl5zI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "uhd": {
+            "url": "https://i.ytimg.com/vi/XDmHFmGl5zI/uhddefault.jpg",
+            "width": 3840,
+            "height": 2160
+          }
+        },
+        "channelTitle": "Arsenal",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-29T22:00:06Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-11-30"
+  },
   "560655": {
     "video": {
       "kind": "youtube#searchResult",
@@ -3720,8 +3773,105 @@
     "lastCheckedDate": "2026-11-29"
   },
   "560656": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "K7OfRCgx-nR-pxjEBzRw0cBnIGU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "_-D10_K4-AA"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-29T22:05:01Z",
+        "channelId": "UC9LQwHZoucFT94I2h6JOcjw",
+        "title": "Highlights: Everton 1-1 Liverpool 🔵🔴",
+        "description": "Get closer to LFC this season with All Red Video! Full-match replays, exclusive interviews, live audio and much more available ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_-D10_K4-AA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_-D10_K4-AA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_-D10_K4-AA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/_-D10_K4-AA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/_-D10_K4-AA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Liverpool FC",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-29T22:05:01Z"
+      }
+    },
+    "attempts": 2,
+    "lastCheckedDate": "2026-11-30"
+  },
+  "560657": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "yyiffBCCebIiZNbvzHC8ANPphPM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "JEazX1f95bw"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-30T12:05:41Z",
+        "channelId": "UCeOCuVSSweaEj6oVtJZEKQw",
+        "title": "Extended Highlights: Tavernier scores 6th Premier League goal of the season in away win at Fulham",
+        "description": "Extended highlights from AFC Bournemouth's 2-1 win against Fulham in the Premier League, with Marcus Tavernier and Justin ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/JEazX1f95bw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/JEazX1f95bw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/JEazX1f95bw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/JEazX1f95bw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/JEazX1f95bw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/JEazX1f95bw/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "AFC Bournemouth",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-30T12:05:41Z"
+      }
+    },
     "attempts": 1,
-    "lastCheckedDate": "2026-11-29"
+    "lastCheckedDate": "2026-11-30"
   },
   "560658": {
     "video": {
@@ -3775,5 +3925,159 @@
     },
     "attempts": 1,
     "lastCheckedDate": "2026-11-28"
+  },
+  "560659": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "ajKyDWefuhgiGQAaSk5RKE3TRZE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "qXmjKxR1rSc"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-29T16:41:11Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Brighton v. Newcastle United | PREMIER LEAGUE HIGHLIGHTS | 11/29/2026",
+        "description": "Watch full-match highlights from Brighton's showdown with Newcastle United at the Amex in Matchweek 12. #NBCSports #Soccer ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/qXmjKxR1rSc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/qXmjKxR1rSc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/qXmjKxR1rSc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/qXmjKxR1rSc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/qXmjKxR1rSc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-29T16:41:11Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-11-30"
+  },
+  "560660": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "wXtFS1mqB9ay0JcKZaCAXIANH3A",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "-maE2V49pIU"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-29T22:00:20Z",
+        "channelId": "UCEg25rdRZXg32iwai6N6l0w",
+        "title": "Maddison OLIMPICO! 🚨 | Sunderland 0-2 Tottenham | Premier League Highlights",
+        "description": "Watch highlights from Tottenham Hotspurs's 2-0 win at Sunderland in the Premier League, including a brilliant brace from James ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-maE2V49pIU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-maE2V49pIU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-maE2V49pIU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-maE2V49pIU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-maE2V49pIU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/-maE2V49pIU/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Tottenham Hotspur",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-29T22:00:20Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-11-30"
+  },
+  "560661": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "1ECpXlbyFx9afsbb10BwIcf-lsk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ptP0BkzlJWo"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-29T16:24:29Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Regan Slater snags Hull City&#39;s third against Crystal Palace | Premier League",
+        "description": "It's a mauling at Selhurst Park as Regan Slater buries Hull City's third against Crystal Palace late in the second half. #NBCSports ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ptP0BkzlJWo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ptP0BkzlJWo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ptP0BkzlJWo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ptP0BkzlJWo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ptP0BkzlJWo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/ptP0BkzlJWo/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-29T16:24:29Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-11-30"
   }
 }
