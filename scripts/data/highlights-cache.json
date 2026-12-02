@@ -4079,5 +4079,53 @@
     },
     "attempts": 1,
     "lastCheckedDate": "2026-11-30"
+  },
+  "560668": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "3Q1SKFvvjV_ozMxGm7j2wY4nSoQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "G797XqcXVoU"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-01T22:56:39Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Coventry City v. Ipswich Town | PREMIER LEAGUE HIGHLIGHTS | 12/1/2026",
+        "description": "Watch full-match highlights from Ipswich Town's battle against Coventry City at the CBS Arena in the first fixture of Matchweek 13.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/G797XqcXVoU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/G797XqcXVoU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/G797XqcXVoU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/G797XqcXVoU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/G797XqcXVoU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-01T22:56:39Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-02"
   }
 }
