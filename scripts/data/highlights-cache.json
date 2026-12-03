@@ -4080,6 +4080,261 @@
     "attempts": 1,
     "lastCheckedDate": "2026-11-30"
   },
+  "560663": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "ztX7Eip9gCtD5QHyy2nV60IAxlk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "JbNW3MR6huE"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-02T21:29:51Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Florian Wirtz dinks Liverpool ahead of Sunderland | Premier League",
+        "description": "VAR couldn't confirm if the ball went completely out of play in the build up to Liverpool's opener, allowing Florian Wirtz's third goal ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/JbNW3MR6huE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/JbNW3MR6huE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/JbNW3MR6huE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/JbNW3MR6huE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/JbNW3MR6huE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/JbNW3MR6huE/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-02T21:29:51Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-03"
+  },
+  "560664": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "XPNLXMXk03nZ2nANd_P_dBWe81o",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "eJiEXUTuH9M"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-02T22:07:59Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Hull City v. Nottingham Forest | PREMIER LEAGUE HIGHLIGHTS | 12/2/2026",
+        "description": "Enjoy full-match highlights from Hull City's battle with Nottingham Forest at MKM Stadium in Matchweek 13. #NBCSports #Soccer ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/eJiEXUTuH9M/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/eJiEXUTuH9M/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/eJiEXUTuH9M/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/eJiEXUTuH9M/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/eJiEXUTuH9M/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-02T22:07:59Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-03"
+  },
+  "560665": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "W6JwfCaZOd25UBf5ABclfjWWTKA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "4n0TIK2XJ3Q"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-03T00:09:03Z",
+        "channelId": "UCU2PacFf99vhb3hNiYDmxww",
+        "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS | Premier League 2026/27",
+        "description": "PL Matchday 13 - Highlights of Chelsea's 2-1 Premier League win against Crystal Palace at Stamford Bridge... Subscribe to our ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/4n0TIK2XJ3Q/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/4n0TIK2XJ3Q/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/4n0TIK2XJ3Q/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/4n0TIK2XJ3Q/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/4n0TIK2XJ3Q/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/4n0TIK2XJ3Q/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Chelsea Football Club",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-03T00:09:03Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-03"
+  },
+  "560666": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "oKi_ijBjXKaY1DAJB0h45EOdb58",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "WPz5uBx1exk"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-03T00:00:25Z",
+        "channelId": "UCICNP0mvtr0prFwGUQIABfQ",
+        "title": "BRIAN MADJO WITH THE WINNER | Aston Villa 2-1 Everton | Premier League Highlights",
+        "description": "Action from Villa Park as Villa come from behind to beat Everton. __ Stay ahead of the game and be the first to know when we ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WPz5uBx1exk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WPz5uBx1exk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WPz5uBx1exk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/WPz5uBx1exk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/WPz5uBx1exk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Aston Villa Football Club",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-03T00:00:25Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-03"
+  },
+  "560667": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "bGerFoXVJdtiD073YOHMggWbgoQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "tWxsBjjSBqg"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-03T00:00:21Z",
+        "channelId": "UCAalMUm3LIf504ItA3rqfug",
+        "title": "LATE DRAMA AT THE GTECH! 🐝 Brentford 1-1 Arsenal | Dango Ouattara&#39;s HUGE Equaliser! | Highlights",
+        "description": "WHAT A FINISH AT THE GTECH! Brentford leave it late to earn a 1-1 draw against Arsenal! Watch all the key moments, goals ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/tWxsBjjSBqg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/tWxsBjjSBqg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/tWxsBjjSBqg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/tWxsBjjSBqg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/tWxsBjjSBqg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/tWxsBjjSBqg/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Brentford Football Club",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-03T00:00:21Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-03"
+  },
   "560668": {
     "video": {
       "kind": "youtube#searchResult",
@@ -4127,5 +4382,149 @@
     },
     "attempts": 1,
     "lastCheckedDate": "2026-12-02"
+  },
+  "560669": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "YGPMJ6uM0-BJdWpPUIeL-WWbY08",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "yYvmLRhQ4gc"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-02T22:07:13Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Manchester City v. Leeds United | PREMIER LEAGUE HIGHLIGHTS | 12/2/2026",
+        "description": "Watch full-match highlights from Leeds United's visit to the Etihad to take on Manchester City in Matchweek 13. #NBCSports ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/yYvmLRhQ4gc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/yYvmLRhQ4gc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/yYvmLRhQ4gc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/yYvmLRhQ4gc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/yYvmLRhQ4gc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-02T22:07:13Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-03"
+  },
+  "560670": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "ru5o_mzuZ-YV34Cr0K3jJE0T3Us",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "dZm9Uptb7R8"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-02T22:54:09Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Newcastle United v. Manchester United | PREMIER LEAGUE HIGHLIGHTS | 12/2/2026",
+        "description": "Relive full-match highlights from Manchester United's trip to St. James' Park to take on Newcastle United in Matchweek 13.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/dZm9Uptb7R8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/dZm9Uptb7R8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/dZm9Uptb7R8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/dZm9Uptb7R8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/dZm9Uptb7R8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-02T22:54:09Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-03"
+  },
+  "560671": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "POBtt3_l97CoibJsjverA1Mbq_M",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "GTotaTEyBt4"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-02T22:47:17Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Bournemouth v. Brighton | PREMIER LEAGUE HIGHLIGHTS | 12/2/2026",
+        "description": "Watch full-match highlights from Bournemouth's Matchweek 13 matchup with Brighton at the Vitality Stadium. #NBCSports ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/GTotaTEyBt4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/GTotaTEyBt4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/GTotaTEyBt4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/GTotaTEyBt4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/GTotaTEyBt4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-02T22:47:17Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-03"
   }
 }
