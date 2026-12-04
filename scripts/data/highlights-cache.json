@@ -4080,6 +4080,54 @@
     "attempts": 1,
     "lastCheckedDate": "2026-11-30"
   },
+  "560662": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "-l8tCGS2EEQY6tn4ILdZvja8TSk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "V-Ebkhzh2n8"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-03T22:48:17Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Tottenham Hotspur v. Fulham | PREMIER LEAGUE HIGHLIGHTS | 12/3/2026",
+        "description": "Relive full-match highlights from Fulham's visit to Tottenham Hotspur Stadium to take on Spurs in the final fixture of Matchweek 13.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/V-Ebkhzh2n8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/V-Ebkhzh2n8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/V-Ebkhzh2n8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/V-Ebkhzh2n8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/V-Ebkhzh2n8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-03T22:48:17Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-04"
+  },
   "560663": {
     "video": {
       "kind": "youtube#searchResult",
