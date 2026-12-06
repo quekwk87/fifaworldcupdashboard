@@ -4575,8 +4575,365 @@
     "attempts": 1,
     "lastCheckedDate": "2026-12-03"
   },
-  "560676": {
+  "560673": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "mdiGyyNc6jNpGieWSx32-m2tEIE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "a72gWHgczTg"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-05T17:32:20Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Bruno Fernandes powers Manchester United 3-0 up over Coventry City | Premier League",
+        "description": "Manchester United are in cruise control early in the first half at Old Trafford thanks to Bruno Fernandes' brilliant finish to make it ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/a72gWHgczTg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/a72gWHgczTg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/a72gWHgczTg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/a72gWHgczTg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/a72gWHgczTg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/a72gWHgczTg/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-05T17:32:20Z"
+      }
+    },
     "attempts": 1,
-    "lastCheckedDate": "2026-12-05"
+    "lastCheckedDate": "2026-12-06"
+  },
+  "560674": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "y0tDjr_l_q44ThfbhE6wBYWa6jA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "oSRgmT-S3zM"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-05T17:40:57Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Leeds United v. Ipswich Town | PREMIER LEAGUE HIGHLIGHTS | 12/5/2026",
+        "description": "Watch full-match highlights from Leeds' matchup with Ipswich Town at Elland Road in Matchweek 14. #NBCSports #Soccer ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/oSRgmT-S3zM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/oSRgmT-S3zM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/oSRgmT-S3zM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/oSRgmT-S3zM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/oSRgmT-S3zM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-05T17:40:57Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-06"
+  },
+  "560676": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "_bX7OJo8Z8YO48-r008IcLSxKp0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "rnMOttMTmdw"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-05T23:11:39Z",
+        "channelId": "UCU2PacFf99vhb3hNiYDmxww",
+        "title": "Chelsea 3-0 Liverpool | HIGHLIGHTS | Premier League 2026/27",
+        "description": "PL Matchday 14 - Highlights of Chelsea's 3-0 Premier League win against Liverpool at Stamford Bridge... Subscribe to our ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rnMOttMTmdw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rnMOttMTmdw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rnMOttMTmdw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/rnMOttMTmdw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/rnMOttMTmdw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/rnMOttMTmdw/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Chelsea Football Club",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-05T23:11:39Z"
+      }
+    },
+    "attempts": 2,
+    "lastCheckedDate": "2026-12-06"
+  },
+  "560677": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "dnvGlAUJNsLySJUJyh0wtNLW4_0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "94TqYRh3eEU"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-06T00:00:02Z",
+        "channelId": "UCkzCjdRMrW2vXLx8mvPVLdQ",
+        "title": "HIGHLIGHTS | Brentford 1-1 Man City | City held by a late equaliser at Brentford",
+        "description": "An 88th-minute equaliser by Brentford condemned City to a 1-1 draw in at the Gtech Community Stadium. Subscribe to the official ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/94TqYRh3eEU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/94TqYRh3eEU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/94TqYRh3eEU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/94TqYRh3eEU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/94TqYRh3eEU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/94TqYRh3eEU/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Man City",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-06T00:00:02Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-06"
+  },
+  "560678": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "q9GtAxuZL6S8KPW05sGyyLhna50",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "AxuvzuP3k_E"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-05T22:00:30Z",
+        "channelId": "UCeOCuVSSweaEj6oVtJZEKQw",
+        "title": "Cherries beaten for the first time since October in Tigers defeat  | AFC Bournemouth 0-2 Hull City",
+        "description": "Make sure you don't miss anything from the Cherries by tapping the and following us on social media: TikTok: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/AxuvzuP3k_E/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/AxuvzuP3k_E/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/AxuvzuP3k_E/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/AxuvzuP3k_E/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/AxuvzuP3k_E/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/AxuvzuP3k_E/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "AFC Bournemouth",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-05T22:00:30Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-06"
+  },
+  "560679": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "1plw126_QXt_oD2rKlT4Z0cIp3o",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "TcUFYtRaqjU"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-05T22:00:05Z",
+        "channelId": "UCICNP0mvtr0prFwGUQIABfQ",
+        "title": "MBAYE COMPLETES THE COME BACK!! | Aston Villa 3-3 Crystal Palace | Premier League Highlights",
+        "description": "Action from Villa Park as Villa Complete a last minute comeback!! __ Stay ahead of the game and be the first to know when we ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/TcUFYtRaqjU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/TcUFYtRaqjU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/TcUFYtRaqjU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/TcUFYtRaqjU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/TcUFYtRaqjU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/TcUFYtRaqjU/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Aston Villa Football Club",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-05T22:00:05Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-06"
+  },
+  "560680": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "VCYxB14P7wxaQIHwQ8mvfKOyJSE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ENbzkPOXIpg"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-05T20:05:50Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Nottingham Forest v. Brighton | PREMIER LEAGUE HIGHLIGHTS | 12/5/2026",
+        "description": "Watch full-match highlights from Brighton's visit to the City Ground to battle Nottingham Forest in Matchweek 14. #NBCSports ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ENbzkPOXIpg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ENbzkPOXIpg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ENbzkPOXIpg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ENbzkPOXIpg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ENbzkPOXIpg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-05T20:05:50Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-06"
   }
 }
