@@ -4575,6 +4575,59 @@
     "attempts": 1,
     "lastCheckedDate": "2026-12-03"
   },
+  "560672": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "YxXG36h8FtzteWPu5njrRH3TFwE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "GS6lpBFoaK0"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-06T22:00:33Z",
+        "channelId": "UCpryVRk_VDudG8SHXgWcG0w",
+        "title": "GABRIEL SCORES EQUALISER IN NORTH LONDON DERBY | HIGHLIGHTS | Tottenham vs Arsenal (1-1) | PL",
+        "description": "Gabriel grabbed a second-half equaliser to earn a deserved 1-1 draw away at Spurs to maintain our lead at the top of the Premier ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/GS6lpBFoaK0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/GS6lpBFoaK0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/GS6lpBFoaK0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/GS6lpBFoaK0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/GS6lpBFoaK0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/GS6lpBFoaK0/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Arsenal",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-06T22:00:33Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-07"
+  },
   "560673": {
     "video": {
       "kind": "youtube#searchResult",
@@ -4675,6 +4728,59 @@
     },
     "attempts": 1,
     "lastCheckedDate": "2026-12-06"
+  },
+  "560675": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "QFJGgCAAIkQfDa84vDbRFKdzrrY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Uu9nhOF4qtM"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-06T15:11:55Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Trai Hume&#39;s penalty gives Sunderland 1-0 lead over Newcastle United | Premier League",
+        "description": "Following a lengthy VAR review, Sunderland are awarded a penalty where Trai Hume scores the spot kick to give the Black Cats ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Uu9nhOF4qtM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Uu9nhOF4qtM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Uu9nhOF4qtM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Uu9nhOF4qtM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Uu9nhOF4qtM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/Uu9nhOF4qtM/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-06T15:11:55Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-07"
   },
   "560676": {
     "video": {
@@ -4935,5 +5041,58 @@
     },
     "attempts": 1,
     "lastCheckedDate": "2026-12-06"
+  },
+  "560681": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "Jy0MHrq7JKMuigXijDi6TNoSeUQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "NQlZ2ADavLQ"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-06T22:00:49Z",
+        "channelId": "UCG5qGWdu8nIRZqJ_GgDwQ-w",
+        "title": "EVERY Goal from Matchweek 14 | 2026/27 Premier League Highlights",
+        "description": "Love this video? We've got even more for you to enjoy on the Premier League App iOS: https://preml.ge/PLAppYT Android: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/NQlZ2ADavLQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/NQlZ2ADavLQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/NQlZ2ADavLQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/NQlZ2ADavLQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/NQlZ2ADavLQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/NQlZ2ADavLQ/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Premier League",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-06T22:00:49Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-07"
   }
 }
