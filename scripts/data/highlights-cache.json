@@ -5094,5 +5094,202 @@
     },
     "attempts": 1,
     "lastCheckedDate": "2026-12-07"
+  },
+  "560686": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "x-FzLjlDXAxC_RIS8uhoJIV6FIg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "qdI2DvIPwns"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-12T18:26:38Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Ipswich Town v. Newcastle United | PREMIER LEAGUE HIGHLIGHTS | 12/12/2026",
+        "description": "Relive full-match highlights from Ipswich Town's showdown with Newcastle United at Portman Road in Matchweek 15.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/qdI2DvIPwns/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/qdI2DvIPwns/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/qdI2DvIPwns/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/qdI2DvIPwns/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/qdI2DvIPwns/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-12T18:26:38Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-12"
+  },
+  "560689": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "XQr1GTWfFyq53FL3yvShpCFOf10",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "zu9ex7wLPrc"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-12T19:36:46Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Cole Palmer puts Chelsea 3-2 ahead of Manchester City | Premier League",
+        "description": "Following a lengthy VAR review, Cole Palmer's tidy finish past Gianluigi Donnarumma is given to make it 3-2 for Chelsea against ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/zu9ex7wLPrc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/zu9ex7wLPrc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/zu9ex7wLPrc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/zu9ex7wLPrc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/zu9ex7wLPrc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/zu9ex7wLPrc/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-12T19:36:46Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-12"
+  },
+  "560690": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "gHE_rDQjeoje4mFysH2nMvNiwoE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "AkmqbRpRQJc"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-12T17:39:17Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Liverpool v. Leeds United | PREMIER LEAGUE HIGHLIGHTS | 12/12/2026",
+        "description": "Watch full-match highlights from Leeds' visit to Anfield to face Liverpool in Matchweek 15. #NBCSports #Soccer #PremierLeague ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/AkmqbRpRQJc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/AkmqbRpRQJc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/AkmqbRpRQJc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/AkmqbRpRQJc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/AkmqbRpRQJc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-12T17:39:17Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-12"
+  },
+  "560691": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "0pxBXEAehS1gO1LXnaxWgqNRyko",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "j2BlDL2yRSg"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-12T17:34:04Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Fulham v. Brentford | PREMIER LEAGUE HIGHLIGHTS | 12/12/2026",
+        "description": "Enjoy full-match highlights from Brentford's West London derby against Fulham at Craven Cottage in Matchweek 15. #NBCSports ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/j2BlDL2yRSg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/j2BlDL2yRSg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/j2BlDL2yRSg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/j2BlDL2yRSg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/j2BlDL2yRSg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-12T17:34:04Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-12"
   }
 }
