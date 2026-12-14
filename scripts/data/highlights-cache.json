@@ -5095,6 +5095,218 @@
     "attempts": 1,
     "lastCheckedDate": "2026-12-07"
   },
+  "560682": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "YFs_JbPoYCAzpurRHxHcHtYZrJ4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "_O2swpurfOc"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-13T14:28:20Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Wilson Isidor smashes Sunderland in front of Nottingham Forest | Premier League",
+        "description": "Trai Hume sends in a picture-perfect cross and the finish from Wilson Isidor is just as good as the assist to give the Black Cats an ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_O2swpurfOc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_O2swpurfOc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_O2swpurfOc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/_O2swpurfOc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/_O2swpurfOc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/_O2swpurfOc/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-13T14:28:20Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-14"
+  },
+  "560683": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "xSMdiyNUou6gQAbDs9mUJWs4oFo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "eogAZk4LqfQ"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-13T20:55:02Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Jean-Philippe Mateta puts Crystal Palace 1-0 ahead of Manchester United | Premier League",
+        "description": "Jean-Philippe Mateta gives Selhurst Park something to celebrate as he puts the Eagles 1-0 ahead of Manchester United.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/eogAZk4LqfQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/eogAZk4LqfQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/eogAZk4LqfQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/eogAZk4LqfQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/eogAZk4LqfQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/eogAZk4LqfQ/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-13T20:55:02Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-14"
+  },
+  "560684": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "4rtq0Bm9t_3YgzFXeVWmJPdYfBg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "kzKi6UY8xFo"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-14T21:58:04Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Antonín Kinsky’s own goal gifts Hull City early lead over Spurs | Premier League",
+        "description": "Somewhere, Jason Cundy is smiling as Matt Crooks dons the Jamie O'Hara mask to celebrate Hull City's go-ahead goal against ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/kzKi6UY8xFo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/kzKi6UY8xFo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/kzKi6UY8xFo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/kzKi6UY8xFo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/kzKi6UY8xFo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/kzKi6UY8xFo/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-14T21:58:04Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-14"
+  },
+  "560685": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "6t9XCdsPVCC5LBSCjuPv0ansNFs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "r3yGjyvAM7E"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-13T15:55:47Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Pascal Gross makes it 1-0 for Brighton against Everton | Premier League",
+        "description": "Brighton score their first Premier League goal in over a month as Pascal Gross finds the back of the net to make it 1-0 against the ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/r3yGjyvAM7E/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/r3yGjyvAM7E/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/r3yGjyvAM7E/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/r3yGjyvAM7E/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/r3yGjyvAM7E/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/r3yGjyvAM7E/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-13T15:55:47Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-14"
+  },
   "560686": {
     "video": {
       "kind": "youtube#searchResult",
@@ -5142,6 +5354,112 @@
     },
     "attempts": 1,
     "lastCheckedDate": "2026-12-12"
+  },
+  "560687": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "O49ec8RwYenfV5xyObAWs9xnND8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "TwVZKb6l3XU"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-13T22:00:30Z",
+        "channelId": "UCICNP0mvtr0prFwGUQIABfQ",
+        "title": "Aston Villa knock Coventry for SIX 🔥 | Coventry City v Aston Villa | Highlights",
+        "description": "Watch the highlights from today's action as Aston Villa put 6 past Coventry City! __ Stay ahead of the game and be the first to know ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/TwVZKb6l3XU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/TwVZKb6l3XU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/TwVZKb6l3XU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/TwVZKb6l3XU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/TwVZKb6l3XU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/TwVZKb6l3XU/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Aston Villa Football Club",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-13T22:00:30Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-14"
+  },
+  "560688": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "MNcnzdhHoDU6aMInXj74byhaIOg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "uwP_SngAgT4"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-13T22:00:04Z",
+        "channelId": "UCpryVRk_VDudG8SHXgWcG0w",
+        "title": "ODEGAARD, HAVERTZ &amp; BRUNO SEND US SIX POINTS CLEAR | HIGHLIGHTS | Arsenal vs Bournemouth (4-1) | PL",
+        "description": "We returned to winning ways in a 4-1 dismantling of Bournemouth at Emirates Stadium to extend our lead at the top of the Premier ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/uwP_SngAgT4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/uwP_SngAgT4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/uwP_SngAgT4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/uwP_SngAgT4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/uwP_SngAgT4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/uwP_SngAgT4/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Arsenal",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-13T22:00:04Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-14"
   },
   "560689": {
     "video": {
