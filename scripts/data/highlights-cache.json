@@ -5609,5 +5609,270 @@
     },
     "attempts": 1,
     "lastCheckedDate": "2026-12-12"
+  },
+  "560692": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "9Dph5XqlGNEU04z-yluhTsoA83M",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "11SEUgriauI"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-19T22:00:11Z",
+        "channelId": "UCyQcJHDN4uYfPa1DHzKVSnw",
+        "title": "Leeds United 3-0 Fulham | Premier League highlights | DCL at the double in 4th home win in a row!",
+        "description": "Highlights from our game against Fulham at Elland Road in the 2026/27 Premier League. @redbull Get exclusive Leeds United ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/11SEUgriauI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/11SEUgriauI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/11SEUgriauI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/11SEUgriauI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/11SEUgriauI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/11SEUgriauI/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Leeds United Official",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-19T22:00:11Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-20"
+  },
+  "560695": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "2hYbhjnnZnfoMAgCZCexkvtKLYE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "b1yMLYz7RPk"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-19T22:00:05Z",
+        "channelId": "UCywGl_BPp9QhD0uAcP2HsJw",
+        "title": "Brentford 1 Newcastle United 4 | Premier League Highlights",
+        "description": "Match action from Newcastle United's 4-1 away win at Brentford in the Premier League. For more from Newcastle United, check ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/b1yMLYz7RPk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/b1yMLYz7RPk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/b1yMLYz7RPk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/b1yMLYz7RPk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/b1yMLYz7RPk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/b1yMLYz7RPk/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Newcastle United",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-19T22:00:05Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-20"
+  },
+  "560696": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "JtN-RUf6dxXqHhp_ZOE31YozNuk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "rFUjqGj82kw"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-19T16:19:39Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Erling Haaland heads Manchester City in front of Hull City | Premier League",
+        "description": "Konstantinos Tzolakis does his best to keep out Erling Haaland's header but after video review, the ball crosses the line for ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rFUjqGj82kw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rFUjqGj82kw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rFUjqGj82kw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/rFUjqGj82kw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/rFUjqGj82kw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/rFUjqGj82kw/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-19T16:19:39Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-20"
+  },
+  "560698": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "RijLhLmvtWs5LA2fvik9ZtEwB_0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "GkWMgmW9tlQ"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-19T16:16:55Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Antonio Silva puts Bournemouth ahead of Coventry City | Premier League",
+        "description": "Bournemouth find their breakthrough as Antonio Silva scores his first goal for the Cherries to make it 1-0 against Coventry city at ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/GkWMgmW9tlQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/GkWMgmW9tlQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/GkWMgmW9tlQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/GkWMgmW9tlQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/GkWMgmW9tlQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/GkWMgmW9tlQ/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-19T16:16:55Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-20"
+  },
+  "560700": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "wJjIUoL7qXuXjIWW4BNEoQO1JMI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "4k06BmzjORg"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-19T22:00:08Z",
+        "channelId": "UCEg25rdRZXg32iwai6N6l0w",
+        "title": "Liverpool 2-1 Tottenham | Premier League Highlights",
+        "description": "The key action from our Premier League clash against Liverpool at the Anfield. SUBSCRIBE to ensure you don't miss a video from ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/4k06BmzjORg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/4k06BmzjORg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/4k06BmzjORg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/4k06BmzjORg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/4k06BmzjORg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/4k06BmzjORg/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Tottenham Hotspur",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-19T22:00:08Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-20"
   }
 }
