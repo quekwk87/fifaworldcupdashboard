@@ -5663,6 +5663,63 @@
     "attempts": 1,
     "lastCheckedDate": "2026-12-20"
   },
+  "560693": {
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-21"
+  },
+  "560694": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "-l-e1cklD1_UtvMjH1q-Q1dD-bk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "BXD5sF19W1M"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-20T22:00:32Z",
+        "channelId": "UCtK4QAczAN2mt2ow_jlGinQ",
+        "title": "NOTTINGHAM FOREST v EVERTON | Premier League highlights",
+        "description": "Key moments from Premier League clash at the City Ground. Subscribe to Everton Football Club's official YouTube Channel: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/BXD5sF19W1M/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/BXD5sF19W1M/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/BXD5sF19W1M/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/BXD5sF19W1M/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/BXD5sF19W1M/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/BXD5sF19W1M/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Everton Football Club",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-20T22:00:32Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-21"
+  },
   "560695": {
     "video": {
       "kind": "youtube#searchResult",
@@ -5769,6 +5826,59 @@
     "attempts": 1,
     "lastCheckedDate": "2026-12-20"
   },
+  "560697": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "5-BHF8TfGPlsU8PQuH2P_2vyT7Y",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ZiFlhzAr4uA"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-20T16:19:28Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Kevin Danso brings Sunderland level in 95TH MINUTE against Crystal Palace | Premier League",
+        "description": "It's heartbreak for Crystal Palace as they surrender another two-goal lead after Kevin Danso makes it 2-2 for Sunderland in the ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ZiFlhzAr4uA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ZiFlhzAr4uA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ZiFlhzAr4uA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ZiFlhzAr4uA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ZiFlhzAr4uA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/ZiFlhzAr4uA/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-20T16:19:28Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-21"
+  },
   "560698": {
     "video": {
       "kind": "youtube#searchResult",
@@ -5821,6 +5931,59 @@
     },
     "attempts": 1,
     "lastCheckedDate": "2026-12-20"
+  },
+  "560699": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "q4g3uC0zFO25BCPwKH9WO_cLYfM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "q8cYJ7AG1v8"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-20T22:00:18Z",
+        "channelId": "UC6yW44UGJJBvYTlfC7CRg2Q",
+        "title": "Arsenal 3-2 Man Utd | Highlights",
+        "description": "Watch the key moments from Manchester United's trip to face Arsenal in the Premier League. Join us to access Manchester ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/q8cYJ7AG1v8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/q8cYJ7AG1v8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/q8cYJ7AG1v8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/q8cYJ7AG1v8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/q8cYJ7AG1v8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/q8cYJ7AG1v8/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Manchester United",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-20T22:00:18Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-21"
   },
   "560700": {
     "video": {
