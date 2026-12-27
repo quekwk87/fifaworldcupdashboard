@@ -6139,5 +6139,366 @@
     },
     "attempts": 1,
     "lastCheckedDate": "2026-12-22"
+  },
+  "560702": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "TDmcroiXQAicupJ5WM6xRW1iYKc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "38u4TQ6R00M"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-26T22:00:30Z",
+        "channelId": "UCICNP0mvtr0prFwGUQIABfQ",
+        "title": "Villa 2-0 Leeds United | Premier League Highlights",
+        "description": "Action as Villa beat Leeds United on Boxing Day at Villa Park in the Premier League. __ Stay ahead of the game and be the first to ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/38u4TQ6R00M/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/38u4TQ6R00M/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/38u4TQ6R00M/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/38u4TQ6R00M/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/38u4TQ6R00M/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Aston Villa Football Club",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-26T22:00:30Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-27"
+  },
+  "560705": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "Yswe9m1Qfjy_BR9UkgSLWRPL3NU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "MkRLTuFfOL4"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-26T16:56:11Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Noah Sadiki’s belter doubles Sunderland’s lead over Everton | Premier League",
+        "description": "Jordan Pickford gets a touch but there's nothing the Everton goalkeeper can do to keep out Noah Sadiki's screamer from distance ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/MkRLTuFfOL4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/MkRLTuFfOL4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/MkRLTuFfOL4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/MkRLTuFfOL4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/MkRLTuFfOL4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/MkRLTuFfOL4/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-26T16:56:11Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-27"
+  },
+  "560707": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "VArS2VQJ0y99uuK96idfxHfnRl4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "bvarMS5Eyd4"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-27T00:00:23Z",
+        "channelId": "UCkzCjdRMrW2vXLx8mvPVLdQ",
+        "title": "HIGHLIGHTS | Newcastle 1-2 Man City | Haaland and Doku on target in Boxing Day victory!",
+        "description": "Manchester City made it back-to-back victories in the Premier League with a well-earned 2-1 win over Newcastle United at St ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/bvarMS5Eyd4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/bvarMS5Eyd4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/bvarMS5Eyd4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/bvarMS5Eyd4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/bvarMS5Eyd4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/bvarMS5Eyd4/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Man City",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-27T00:00:23Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-27"
+  },
+  "560708": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "TAvBsqQFS3Vdx8SO_t_cqDrds0A",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "wVg7yKaaRjM"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-26T22:00:16Z",
+        "channelId": "UC2VLfz92cTT8jHIFOecC-LA",
+        "title": "Defeat at the Cottage | Fulham 0-4 Brighton | Premier League Highlights",
+        "description": "Watch the key moments from Fulham v Brighton in the Premier League. SUBSCRIBE now and never miss an upload: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wVg7yKaaRjM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wVg7yKaaRjM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wVg7yKaaRjM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wVg7yKaaRjM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wVg7yKaaRjM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/wVg7yKaaRjM/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Fulham Football Club",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-26T22:00:16Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-27"
+  },
+  "560709": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "E_0ZPeIiGmpEsIkDTKe_AGTNv-s",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "pNW_Yo-Z4Bs"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-26T17:35:52Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Tottenham Hotspur v. Bournemouth | PREMIER LEAGUE HIGHLIGHTS | 12/26/2026",
+        "description": "Watch full-match highlights from Spurs' Boxing Day fixture against Bournemouth at Tottenham Hotspur Stadium in Matchweek 17.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/pNW_Yo-Z4Bs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/pNW_Yo-Z4Bs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/pNW_Yo-Z4Bs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/pNW_Yo-Z4Bs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/pNW_Yo-Z4Bs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-26T17:35:52Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-27"
+  },
+  "560710": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "GJSlBg4qGCgHbQVDBD7iZ6Zmi5M",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "vY9EErxWwzI"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-26T20:46:59Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Reactions from Liverpool’s dramatic draw with Hull City | Premier League",
+        "description": "Rebecca Lowe, Robbie Earle, and Robbie Mustoe react to Liverpool's controversial draw with Hull City, where the Tigers scored ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vY9EErxWwzI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vY9EErxWwzI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vY9EErxWwzI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vY9EErxWwzI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vY9EErxWwzI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/vY9EErxWwzI/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-26T20:46:59Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-27"
+  },
+  "560711": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "C4iMUYaUF2TdZlIxJi8xbOESQ1k",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "hLfoV9c_xtw"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-26T22:01:31Z",
+        "channelId": "UCAalMUm3LIf504ItA3rqfug",
+        "title": "Ipswich Town 0-0 Brentford | Balcombe keeps clean sheet on PL debut 👏 | Premier League Highlights",
+        "description": "Ellery Balcombe kept a clean sheet on his Premier League debut as Brentford played out a goalless draw with Ipswich Town at ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/hLfoV9c_xtw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/hLfoV9c_xtw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/hLfoV9c_xtw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/hLfoV9c_xtw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/hLfoV9c_xtw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/hLfoV9c_xtw/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Brentford Football Club",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-26T22:01:31Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-27"
   }
 }
