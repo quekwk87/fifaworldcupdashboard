@@ -6654,5 +6654,154 @@
     },
     "attempts": 1,
     "lastCheckedDate": "2026-12-27"
+  },
+  "560716": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "4paZ_dOSxGgFA-ysSL4K9VWDSSI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "bGn0QqwYMbY"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-29T22:18:55Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Hull City v. Leeds United | PREMIER LEAGUE HIGHLIGHTS | 12/29/2026",
+        "description": "Enjoy full-match highlights from Leeds United's showdown against Hull City at MKM Stadium in Matchweek 18. #NBCSports ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/bGn0QqwYMbY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/bGn0QqwYMbY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/bGn0QqwYMbY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/bGn0QqwYMbY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/bGn0QqwYMbY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-29T22:18:55Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-30"
+  },
+  "560719": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "sN0Pp8QE5a0jsEPOiD9asI3Wj4w",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "UMA3ALFxkQI"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-29T23:20:36Z",
+        "channelId": "UCEg25rdRZXg32iwai6N6l0w",
+        "title": "Marmoush strikes! 🇪🇬 | Tottenham 1-1 Brighton | Premier League Highlights",
+        "description": "Watch highlights from Spurs' 1-1 draw with Brighton the Premier League. Omar Marmoush's early goal was cancelled out by ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/UMA3ALFxkQI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/UMA3ALFxkQI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/UMA3ALFxkQI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/UMA3ALFxkQI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/UMA3ALFxkQI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/UMA3ALFxkQI/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Tottenham Hotspur",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-29T23:20:36Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-30"
+  },
+  "560720": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "gaso8afsxWWaqLjIkv3Kr_-yNi0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "j3527Ql4riA"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-29T22:57:59Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Everton v. Manchester City | PREMIER LEAGUE HIGHLIGHTS | 12/29/2026",
+        "description": "Look back on full-match highlights from Manchester City's visit to Hill Dickinson Stadium to take on Everton in Matchweek 18.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/j3527Ql4riA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/j3527Ql4riA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/j3527Ql4riA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/j3527Ql4riA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/j3527Ql4riA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-29T22:57:59Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-30"
   }
 }
