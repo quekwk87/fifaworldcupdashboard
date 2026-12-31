@@ -6655,6 +6655,213 @@
     "attempts": 1,
     "lastCheckedDate": "2026-12-27"
   },
+  "560712": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "v8TQIfMIuSvHQ_oc_zkQNO5LIo0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "8b0EEPxHWRc"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-30T20:06:00Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Piero Hincapie nets Arsenal’s equalizer against Fulham | Premier League",
+        "description": "Fulham's early lead over the Gunners is short lived as Piero Hincapie manages to get on the end of Noni Madueke's cross to ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/8b0EEPxHWRc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/8b0EEPxHWRc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/8b0EEPxHWRc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/8b0EEPxHWRc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/8b0EEPxHWRc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/8b0EEPxHWRc/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-30T20:06:00Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-31"
+  },
+  "560713": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "0YQdlWXHLOjOCK08tMlWTs3xeEk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Vsr7Krz7jnw"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-31T00:00:18Z",
+        "channelId": "UCAalMUm3LIf504ItA3rqfug",
+        "title": "Coventry City 1-3 Brentford | Goals from Anthony, Thiago and Carvalho 🤩 | Premier League Highlights",
+        "description": "Brentford rounded off 2026 with a 3-1 Premier League victory over Coventry City. Jaidon Anthony opened the scoring after five ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Vsr7Krz7jnw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Vsr7Krz7jnw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Vsr7Krz7jnw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Vsr7Krz7jnw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Vsr7Krz7jnw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/Vsr7Krz7jnw/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Brentford Football Club",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-31T00:00:18Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-31"
+  },
+  "560714": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "AEbH0nZTEo_CU8mbqHwud9ZDNb4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "LF7igwAX98g"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-31T00:00:14Z",
+        "channelId": "UCICNP0mvtr0prFwGUQIABfQ",
+        "title": "Villa 2-5 Liverpool | Premier League Highlights",
+        "description": "Action from Villa Park as Villa are beaten by Liverpool in the Premier League. __ Stay ahead of the game and be the first to know ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/LF7igwAX98g/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/LF7igwAX98g/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/LF7igwAX98g/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/LF7igwAX98g/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/LF7igwAX98g/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Aston Villa Football Club",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-31T00:00:14Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-31"
+  },
+  "560715": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "Pu5iP5_pBH9TlylKbMWpZb8gCQk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "HwvASYin73Q"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-30T20:25:03Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Harvey Barnes bags a brace for Newcastle against Nottingham Forest | Premier League",
+        "description": "Harvey Barnes can't stop scoring as he scores his second of the match and his ninth on the season to make it 2-0 against ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/HwvASYin73Q/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/HwvASYin73Q/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/HwvASYin73Q/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/HwvASYin73Q/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/HwvASYin73Q/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/HwvASYin73Q/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-30T20:25:03Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-31"
+  },
   "560716": {
     "video": {
       "kind": "youtube#searchResult",
@@ -6702,6 +6909,107 @@
     },
     "attempts": 1,
     "lastCheckedDate": "2026-12-30"
+  },
+  "560717": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "jav6UZM-D-nnsRAFsMzwjHfi194",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "JDMA17lGSDk"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-30T22:16:09Z",
+        "channelId": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "title": "Manchester United v. Sunderland | PREMIER LEAGUE HIGHLIGHTS | 12/30/2026",
+        "description": "Enjoy full-match highlights from Sunderland's visit to Old Trafford to face Manchester United in Matchweek 18. #NBCSports ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/JDMA17lGSDk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/JDMA17lGSDk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/JDMA17lGSDk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/JDMA17lGSDk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/JDMA17lGSDk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "NBC Sports",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-30T22:16:09Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-31"
+  },
+  "560718": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "6ocx9QFFT1sDKMfTindkM0bTsz8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "8vxCm-74A6o"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-31T00:00:18Z",
+        "channelId": "UCU2PacFf99vhb3hNiYDmxww",
+        "title": "Ipswich Town 0-4 Chelsea | HIGHLIGHTS | Premier League 26/27",
+        "description": "PL Matchday 18 - Highlights of Chelsea's 0-4 Premier League win against Ipswich Town at Portman Road... Subscribe to our ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/8vxCm-74A6o/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/8vxCm-74A6o/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/8vxCm-74A6o/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/8vxCm-74A6o/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/8vxCm-74A6o/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/8vxCm-74A6o/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Chelsea Football Club",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-31T00:00:18Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-31"
   },
   "560719": {
     "video": {
@@ -6803,5 +7111,58 @@
     },
     "attempts": 1,
     "lastCheckedDate": "2026-12-30"
+  },
+  "560721": {
+    "video": {
+      "kind": "youtube#searchResult",
+      "etag": "VxT_8i4N8u_3yqWkPUjmrubw_hU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "51NbPFgA6VI"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-31T01:00:26Z",
+        "channelId": "UCeOCuVSSweaEj6oVtJZEKQw",
+        "title": "SPECIAL Brooks finish and Kluivert penalty seal HUGE away win | Crystal Palace 0-2 AFC Bournemouth",
+        "description": "Goals from David Brooks and Justin Kluivert saw the Cherries on their way to their first win in seven games to see out 2026 with a ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/51NbPFgA6VI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/51NbPFgA6VI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/51NbPFgA6VI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/51NbPFgA6VI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/51NbPFgA6VI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/51NbPFgA6VI/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "AFC Bournemouth",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-31T01:00:26Z"
+      }
+    },
+    "attempts": 1,
+    "lastCheckedDate": "2026-12-31"
   }
 }
